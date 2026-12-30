@@ -26,6 +26,8 @@
 
 Version **3.7.1** removes duplicate SpringBoard switches without changing the preference keys written to disk. It follows the 3.7 release, which added a userspace Process Viewer, a kernel-gated Daemon Manager and App Decrypt as native SwiftUI tools. It supports **iOS 26.0 through 27.4 beta 1**, with automatic Terminus file access on iOS 27.0–27.2.1 (A18/M4 chips require a manual Run Terminus) and an automatic carrier setup on iOS 27.3+.
 
+**Vietnamese localization (this fork).** Select **Tiếng Việt** in **Settings → Language**, then quit and reopen Samae. This fork includes **2,523 of 3,548** app strings and **15 of 15** widget strings. Missing app strings fall back to English. The Vietnamese translation is a partial, independent localization of upstream 3.7.1; it does not change the upstream features described below.
+
 See [the changelog](CHANGELOG.md) for every source change. In the app, open **Settings → What’s New** for highlights, the full release notes, and earlier releases.
 
 [Install](#install) · [What’s new](#whats-new-in-371) · [Screenshots](#screenshots) · [Features](#feature-tour) · [Access](#access-modes) · [Releases](#releases) · [Troubleshooting](#troubleshooting)
@@ -201,7 +203,7 @@ See [the changelog](CHANGELOG.md) for every source change. In the app, open **Se
 | --- | --- |
 | **Search** | Use the native search field in the navigation bar in Tools, MobileGestalt, System Tweaks, UIKit, resolution presets, profile switches, and the custom wallpaper catalogue. Existing app pickers and per-app tools use the same field. |
 | **Backups** | Snapshot and restore settings, with a confirmation before deleting saved originals. **Transfer settings** imports or exports settings and presets. |
-| **Language** | Switch between 13 languages in **Settings → Language**. Quit and reopen Samae to apply the new language. |
+| **Language** | Switch between 15 languages, including **Tiếng Việt**, in **Settings → Language**. Quit and reopen Samae to apply the new language. |
 | **What’s New** | Read the current release highlights, the full release notes, and earlier releases from **Settings → What’s New**. |
 | **App Source & Updates** | Open the app source details for signing tools, and run manual update checks from **Settings → App Source & Updates**. |
 | **Access & diagnostics** | **Settings → Access** shows the connected method, **Test Access**, and **Sandbox Token**. **Diagnostics** and **Credits & Licenses** live in the same area. |
